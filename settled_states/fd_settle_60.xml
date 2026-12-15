@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<OpenSimDocument Version="30000"><ForwardTool name="settle_60">
+<model_file>C:\VIKZ\gate1_folder\Knee_Model_V2\runner18_scaled_fixed60.osim</model_file><results_directory>C:\VIKZ\Gate3_Data\settled_states</results_directory>
+<initial_time>0</initial_time><final_time>1.00</final_time>
+<integrator_error_tolerance>1e-4</integrator_error_tolerance>
+<AnalysisSet name="Analyses"><objects><ForceReporter name="ForceReporter">
+<on>true</on><start_time>0.90</start_time><end_time>1.00</end_time><step_interval>5</step_interval><in_degrees>true</in_degrees>
+</ForceReporter></objects></AnalysisSet>
+</ForwardTool></OpenSimDocument>

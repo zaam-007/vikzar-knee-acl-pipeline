@@ -1,0 +1,11 @@
+case_id,subject,maneuver,speed_mps,cut_angle_deg,fatigue,knee_flex_deg,peak_acl_N,pred_acl_N,resid_N,abs_err_N
+G3_238_subject67_cut,subject67,cutting,4.159,53.68,0.279,45,1252.09,921.51,-330.58,330.58
+G3_301_subject70_run,subject70,running,5.545,0.0,0.902,60,461.2,783.44,322.24,322.24
+G3_306_subject70_cut,subject70,cutting,3.958,32.84,0.246,30,1466.32,1150.04,-316.28,316.28
+G3_307_subject70_cut,subject70,cutting,4.155,42.64,0.399,30,1648.25,1368.57,-279.68,279.68
+G3_268_subject53_cut,subject53,cutting,5.559,31.95,0.139,30,1445.17,1199.36,-245.81,245.81
+G3_305_subject70_cut,subject70,cutting,5.255,51.63,0.453,60,1105.31,1338.45,233.14,233.14
+G3_075_subject89_cut,subject89,cutting,4.985,55.3,0.238,45,606.18,797.7,191.52,191.52
+G3_235_subject67_cut,subject67,cutting,6.13,56.81,0.042,30,1636.47,1449.09,-187.38,187.38
+G3_255_subject68_cut,subject68,cutting,6.006,56.83,0.315,30,1647.17,1460.21,-186.96,186.96
+G3_167_subject38_cut,subject38,cutting,6.011,53.89,0.348,15,885.75,1070.51,184.76,184.76

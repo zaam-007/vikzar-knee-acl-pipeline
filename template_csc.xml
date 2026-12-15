@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<OpenSimDocument Version="40600">
+	<ControlSetController name="default">
+		<!--List of components that this component owns and serializes.-->
+		<components />
+		<!--Paths to Components that satisfies the list Socket 'actuators' of type Actuator (description: The list of Actuators that this controller will control.).To specify multiple paths, put spaces between them.-->
+		<socket_actuators></socket_actuators>
+		<!--Flag (true or false) indicating whether or not the controller is enabled.-->
+		<enabled>true</enabled>
+		<!--A Storage (.sto) or an XML control nodes file containing the controls for this controlSet.-->
+		<controls_file>Unassigned</controls_file>
+	</ControlSetController>
+</OpenSimDocument>

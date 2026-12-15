@@ -1,0 +1,6 @@
+imu_3d_angle_noise_deg,note,mae_N,rmse_N,mape_pct,r2,band95_N,tier_acc_pct
+0.0,"Noiseless OpenSim output (oracle upper bound, NOT realizable)",34.456,50.814,4.495,0.977,99.563,96.25
+1.0,2-IMU 3D valgus/rot with +/-1 deg Gaussian noise,42.719,60.602,5.533,0.967,118.29,93.5
+2.0,2-IMU 3D valgus/rot with +/-2 deg Gaussian noise,60.209,93.862,7.444,0.919,183.53,93.375
+3.0,2-IMU 3D valgus/rot with +/-3 deg Gaussian noise,77.967,130.301,9.095,0.847,254.465,92.375
+5.0,2-IMU 3D valgus/rot with +/-5 deg Gaussian noise,85.996,146.345,9.858,0.809,286.306,90.25

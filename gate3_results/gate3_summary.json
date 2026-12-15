@@ -1,0 +1,24 @@
+{
+  "n_total": 310,
+  "n_train": 230,
+  "n_test": 80,
+  "n_train_subjects": 23,
+  "n_test_subjects": 8,
+  "best_model": "HistGBR",
+  "best_metrics_heldout": {
+    "mae_N": 65.47,
+    "rmse_N": 106.718,
+    "mape_pct": 7.747,
+    "r2": 0.899,
+    "band95_N": 209.163,
+    "tier_acc_pct": 97.5
+  },
+  "sprint_vs_cut_gut_check": {
+    "running_true_mean_N": 577.1,
+    "running_pred_mean_N": 614.1,
+    "cutting_true_mean_N": 886.0,
+    "cutting_pred_mean_N": 871.0,
+    "cut_minus_run_true_N": 308.9,
+    "cut_minus_run_pred_N": 256.9
+  }
+}

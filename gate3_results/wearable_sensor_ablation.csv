@@ -1,0 +1,5 @@
+tier,n_features,features,mae_N,rmse_N,mape_pct,r2,band95_N,tier_acc_pct
+1_Shin_Only_Proxy,4,"mass_kg,height_m,speed_mps,f_comp_N",173.799,229.332,24.237,0.532,449.486,76.25
+2_Shin_Plus_EMG,6,"mass_kg,height_m,speed_mps,f_comp_N,quad_act,fatigue",188.709,253.594,25.484,0.428,496.997,75.0
+3_Shin_Thigh_EMG,8,"mass_kg,height_m,speed_mps,cut_angle_deg,knee_flex_deg,f_comp_N,quad_act,fatigue",94.734,165.701,10.746,0.756,324.567,90.0
+4_Full_Physics_Inputs,11,"mass_kg,height_m,speed_mps,cut_angle_deg,fatigue,knee_flex_deg,f_comp_N,f_ant_N,m_valgus_Nm,m_ir_Nm,quad_act",65.47,106.718,7.747,0.899,209.163,97.5
